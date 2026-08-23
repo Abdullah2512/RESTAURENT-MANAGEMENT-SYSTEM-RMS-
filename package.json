@@ -1,0 +1,19 @@
+{
+  "name": "synexus-rms",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+   "dev": "pnpm --dir frontend exec vite",
+"build": "pnpm --dir frontend exec vite build",
+"build:dev": "pnpm --dir frontend exec vite build --mode development",
+"preview": "pnpm --dir frontend exec vite preview",
+"typecheck": "pnpm --dir frontend exec tsc --noEmit",
+"lint": "pnpm --dir frontend exec eslint .",
+"format": "pnpm --dir frontend exec prettier --write ."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@synexus/backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Synexus RMS backend: Postgres schema, row-level security, business-logic triggers and demo seed data.",
+  "type": "module",
+  "scripts": {
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset",
+    "db:diff": "supabase db diff",
+    "db:types": "supabase gen types typescript --local > ../frontend/src/integrations/supabase/types.ts",
+    "start": "supabase start",
+    "stop": "supabase stop"
+  }
+}
